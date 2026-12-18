@@ -47,9 +47,9 @@ function App() {
         />
         <span className="slider"></span>
       </label>
-      
+
       <h1>Aditya</h1>
-      
+
       <nav className="links">
         <a href="https://github.com/thisisadityapatel" target="_blank" rel="noopener noreferrer">github</a>
         <a href="https://linkedin.com/in/thisisadityapatel" target="_blank" rel="noopener noreferrer">linkedin</a>
@@ -62,8 +62,8 @@ function App() {
       </p>
 
       <p>
-        Currently improving on my golf swing, picked up bouldering and halfway 
-        into reading <a href="https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/" target="_blank" rel="noopener noreferrer">Designing Data-Intensive Applications</a>. 
+        Currently improving on my golf swing, picked up bouldering and halfway
+        into reading <a href="https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/" target="_blank" rel="noopener noreferrer">Designing Data-Intensive Applications</a>.
         I'll also try to document more of my thoughts and ideas on this <a href="https://blog.aditya-patel.com" target="_blank" rel="noopener noreferrer">blog</a> in the future.</p>
 
       <div className="email">
@@ -80,7 +80,7 @@ function App() {
               <p className="company">
                 <a href="https://www.wealthsimple.com/en-ca" target="_blank" rel="noopener noreferrer">
                   Wealthsimple
-                </a> — Distributed algorithmic trading systems for direct indexing and portfolio optimization.
+                </a> — Distributed algorithmic trading systems and quadratic portfolio optimization engine.
               </p>
             </div>
             <span className="date">may 2025 — present</span>
@@ -95,7 +95,7 @@ function App() {
               <p className="company">
                 <a href="https://www.wealthsimple.com/en-ca" target="_blank" rel="noopener noreferrer">
                   Wealthsimple
-                </a> — Order generation and simulation systems for trading experimentation.
+                </a> — Simulation platform for trading experimentation.
               </p>
             </div>
             <span className="date">may 2024 — aug 2024</span>
@@ -110,7 +110,7 @@ function App() {
               <p className="company">
                 <a href="https://rbcborealis.com/" target="_blank" rel="noopener noreferrer">
                   RBC Borealis AI
-                </a> — ML & data platform for developer operations.
+                </a> — MLOps.
               </p>
             </div>
             <span className="date">may 2023 — apr 2024</span>
@@ -125,18 +125,18 @@ function App() {
               <p className="company">
                 <a href="https://www.gbm.scotiabank.com/en.html" target="_blank" rel="noopener noreferrer">
                   Scotiabank Capital Markets
-                </a> — Low latency C# tooling for trading desk operations.
+                </a> — Low latency C++ tooling for trading desk operations.
               </p>
             </div>
             <span className="date">may 2022 — aug 2022</span>
           </div>
-          <p className="tech-stack">c#, sql, javascript</p>
+          <p className="tech-stack">c++, c#, sql, javascript</p>
         </article>
 
         <article className="job">
           <div className="job-header">
             <div>
-              <h3>Member of Technical Staff - Platform Engineering</h3>
+              <h3>Member of Technical Staff | Platform Engineering</h3>
               <p className="company">Stealth Startup</p>
             </div>
             <span className="date">aug 2021 — feb 2022</span>
